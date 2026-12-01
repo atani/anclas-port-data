@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T08:36:16.251Z",
+  "generatedAt": "2026-12-01T16:13:48.800Z",
   "season": "2026",
   "players": [
     {
@@ -1625,15 +1625,15 @@
       "role": null
     },
     {
-      "id": 28736,
+      "id": 27930,
       "number": 21,
       "position": "GK",
       "nameJa": "熊澤果歩",
       "nameEn": "KUMAZAWA KAHO",
       "nickname": "くま",
       "photo": {
-        "thumbnail": "https://anclas.jp/wp-content/uploads/2026/09/名称未設定のデザイン-5-150x150.png",
-        "medium": "https://anclas.jp/wp-content/uploads/2026/09/名称未設定のデザイン-5-300x300.png",
+        "thumbnail": "https://anclas.jp/wp-content/uploads/2026/09/名称未設定のデザイン-5.png",
+        "medium": "https://anclas.jp/wp-content/uploads/2026/09/名称未設定のデザイン-5.png",
         "large": "https://anclas.jp/wp-content/uploads/2026/09/名称未設定のデザイン-5.png",
         "full": "https://anclas.jp/wp-content/uploads/2026/09/名称未設定のデザイン-5.png"
       },

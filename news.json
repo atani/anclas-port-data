@@ -1,11 +1,18 @@
 {
-  "generatedAt": "2026-12-02T16:53:00.103Z",
+  "generatedAt": "2026-12-03T18:52:22.166Z",
   "source": {
-    "feedEtag": "\"c1900f106342432f27c54526c5cf886f\"",
-    "feedLastModified": "Wed, 02 Dec 2026 09:01:15 GMT",
+    "feedEtag": "\"b58c9811f6117c356b2d51802dcd5ec5\"",
+    "feedLastModified": "Thu, 03 Dec 2026 03:00:00 GMT",
     "route": "rest"
   },
   "items": [
+    {
+      "id": 31129,
+      "title": "【加入選手のお知らせ】島田 有季帆",
+      "date": "2026-12-03T12:00:00",
+      "url": "https://anclas.jp/news/2026/12/03/12031/",
+      "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/12/い-3-240x300.png"
+    },
     {
       "id": 31120,
       "title": "【加入選手のお知らせ】石田 香麦",
@@ -138,13 +145,6 @@
       "date": "2026-10-28T16:00:00",
       "url": "https://anclas.jp/news/2026/10/28/2026/",
       "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/10/thank_you_2026_ig-240x300.png"
-    },
-    {
-      "id": 30614,
-      "title": "【スタージャンプ福岡2026 2nd】 参加レポート 2026.10.24",
-      "date": "2026-10-27T11:00:00",
-      "url": "https://anclas.jp/news/2026/10/27/10224/",
-      "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/10/S__72056894_0-300x169.jpg"
     }
   ]
 }

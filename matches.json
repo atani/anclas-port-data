@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T21:40:28.561Z",
+  "generatedAt": "2026-12-03T18:52:18.051Z",
   "season": "2026",
   "anclas": {
     "nextMatch": null,
@@ -602,6 +602,13 @@
         "publishedAt": "2026-07-26T01:28:09+00:00"
       },
       {
+        "videoId": "Tun-vMtcLBk",
+        "title": "◤🐝アビスパ福岡 × 福岡J・アンクラス⚓️◢",
+        "thumbnailUrl": "https://i1.ytimg.com/vi/Tun-vMtcLBk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Tun-vMtcLBk",
+        "publishedAt": "2026-07-25T01:17:29+00:00"
+      },
+      {
         "videoId": "I7T8Bsn-jtQ",
         "title": "◤🐝アビスパ福岡 × 福岡J・アンクラス⚓️◢",
         "thumbnailUrl": "https://i2.ytimg.com/vi/I7T8Bsn-jtQ/hqdefault.jpg",
@@ -614,13 +621,6 @@
         "thumbnailUrl": "https://i2.ytimg.com/vi/1Je5QQTGuDE/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=1Je5QQTGuDE",
         "publishedAt": "2026-04-30T11:00:06+00:00"
-      },
-      {
-        "videoId": "PoBWkbhiINY",
-        "title": "サプライズ発表！アンクラスにテーマソング誕生！？制作裏側ドキュメンタリー",
-        "thumbnailUrl": "https://i1.ytimg.com/vi/PoBWkbhiINY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=PoBWkbhiINY",
-        "publishedAt": "2026-03-04T12:00:47+00:00"
       }
     ],
     "latestYouTubeShort": {
@@ -671,7 +671,7 @@
       {
         "id": "146226597",
         "name": "オレンジフェイスタオル",
-        "price": "JPY 4,500(USD 27.95)",
+        "price": "JPY 4,500(USD 28.00)",
         "imageUrl": "https://baseec-img-mng.akamaized.net/images/item/origin/f85a12bda2f78c81de78a076ffc68b1b.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
         "url": "https://anclas.base.shop/items/146226597"
       },
@@ -685,35 +685,35 @@
       {
         "id": "140216254",
         "name": "2026オーセンティックユニフォーム　【オレンジ】",
-        "price": "JPY 16,500(USD 102.47)",
+        "price": "JPY 16,500(USD 102.66)",
         "imageUrl": "https://baseec-img-mng.akamaized.net/images/item/origin/90dc1f90173d11022a9da327accaeb3a.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
         "url": "https://anclas.base.shop/items/140216254"
       },
       {
         "id": "140217401",
         "name": "2026オーセンティックユニフォーム　【アクア】",
-        "price": "JPY 16,500(USD 102.47)",
+        "price": "JPY 16,500(USD 102.66)",
         "imageUrl": "https://baseec-img-mng.akamaized.net/images/item/origin/44c97fca39befd27fbbb5f8dfea6fad1.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
         "url": "https://anclas.base.shop/items/140217401"
       },
       {
         "id": "140216939",
         "name": "2026オーセンティックユニフォーム　【ホワイト】",
-        "price": "JPY 16,500(USD 102.47)",
+        "price": "JPY 16,500(USD 102.66)",
         "imageUrl": "https://baseec-img-mng.akamaized.net/images/item/origin/abf342f7be661bb3eab0e542fa4fa05b.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
         "url": "https://anclas.base.shop/items/140216939"
       },
       {
         "id": "140217933",
         "name": "2026オーセンティックユニフォーム【サクラ】",
-        "price": "JPY 16,500(USD 102.47)",
+        "price": "JPY 16,500(USD 102.66)",
         "imageUrl": "https://baseec-img-mng.akamaized.net/images/item/origin/76710215a7072bafd3ef77c0c12c9173.jpg?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
         "url": "https://anclas.base.shop/items/140217933"
       },
       {
         "id": "85193356",
         "name": "エンブレムフェイスタオル",
-        "price": "JPY 2,310(USD 14.35)",
+        "price": "JPY 2,310(USD 14.37)",
         "imageUrl": "https://baseec-img-mng.akamaized.net/images/item/origin/b3000fa066c5c2692d4ef55bcd838ffe.png?imformat=generic&amp;q=90&amp;im=Resize,width=640,type=normal",
         "url": "https://anclas.base.shop/items/85193356"
       }

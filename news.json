@@ -1,11 +1,18 @@
 {
-  "generatedAt": "2026-12-04T09:57:45.438Z",
+  "generatedAt": "2026-12-07T08:26:09.794Z",
   "source": {
-    "feedEtag": "\"30025117dd96b7cc6ab67e96b062a8eb\"",
-    "feedLastModified": "Fri, 04 Dec 2026 06:49:59 GMT",
+    "feedEtag": "\"b714bf0462f16371752dba9b5e51a8ef\"",
+    "feedLastModified": "Mon, 07 Dec 2026 03:00:00 GMT",
     "route": "rest"
   },
   "items": [
+    {
+      "id": 31157,
+      "title": "【加入選手のお知らせ】鍵谷 天",
+      "date": "2026-12-07T12:00:00",
+      "url": "https://anclas.jp/news/2026/12/07/12071/",
+      "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/12/い-5-240x300.png"
+    },
     {
       "id": 31129,
       "title": "【加入選手のお知らせ】島田 有季帆",
@@ -138,13 +145,6 @@
       "date": "2026-10-29T15:14:37",
       "url": "https://anclas.jp/news/2026/10/29/31168/",
       "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/10/image-43-1024x683.png"
-    },
-    {
-      "id": 30643,
-      "title": "2026シーズン終了のご報告と御礼",
-      "date": "2026-10-28T16:00:00",
-      "url": "https://anclas.jp/news/2026/10/28/2026/",
-      "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/10/thank_you_2026_ig-240x300.png"
     }
   ]
 }

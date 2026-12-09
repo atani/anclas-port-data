@@ -1,11 +1,18 @@
 {
-  "generatedAt": "2026-12-08T10:59:58.525Z",
+  "generatedAt": "2026-12-09T11:35:32.216Z",
   "source": {
-    "feedEtag": "\"fb5faff22c9c4aa848093852b717275e\"",
-    "feedLastModified": "Tue, 08 Dec 2026 05:18:53 GMT",
+    "feedEtag": "\"c1341bd4b6eaaf59886cbfb6656568f3\"",
+    "feedLastModified": "Wed, 09 Dec 2026 05:55:41 GMT",
     "route": "rest"
   },
   "items": [
+    {
+      "id": 31199,
+      "title": "【福岡女学院ANCLAS】12月体験会のお知らせ",
+      "date": "2026-12-09T14:54:49",
+      "url": "https://anclas.jp/news/2026/12/09/12266/",
+      "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/12/image-3-212x300.jpeg"
+    },
     {
       "id": 31157,
       "title": "【加入選手のお知らせ】鍵谷 天",
@@ -138,13 +145,6 @@
       "date": "2026-11-02T13:16:46",
       "url": "https://anclas.jp/news/2026/11/02/529/",
       "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/10/image-36-212x300.png"
-    },
-    {
-      "id": 30664,
-      "title": "【イベントの参加のお知らせ】第68回香蘭祭",
-      "date": "2026-10-29T15:14:37",
-      "url": "https://anclas.jp/news/2026/10/29/31168/",
-      "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/10/image-43-1024x683.png"
     }
   ]
 }

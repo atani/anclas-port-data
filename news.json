@@ -1,11 +1,18 @@
 {
-  "generatedAt": "2026-12-09T11:35:32.216Z",
+  "generatedAt": "2026-12-10T14:33:34.513Z",
   "source": {
-    "feedEtag": "\"c1341bd4b6eaaf59886cbfb6656568f3\"",
-    "feedLastModified": "Wed, 09 Dec 2026 05:55:41 GMT",
+    "feedEtag": "\"7f0c7820e445cabc6bdf8e58bdf1307e\"",
+    "feedLastModified": "Thu, 10 Dec 2026 10:13:36 GMT",
     "route": "rest"
   },
   "items": [
+    {
+      "id": 31209,
+      "title": "【イベント情報】ボートレース福岡 「福岡J・アンクラス杯」表彰式に参加しました",
+      "date": "2026-12-10T17:32:03",
+      "url": "https://anclas.jp/news/2026/12/10/1299/",
+      "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/12/S__74506247_0-300x200.jpg"
+    },
     {
       "id": 31199,
       "title": "【福岡女学院ANCLAS】12月体験会のお知らせ",
@@ -138,13 +145,6 @@
       "date": "2026-11-09T13:46:31",
       "url": "https://anclas.jp/news/2026/11/09/26118/",
       "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/11/S__72826908_0-e1794199471971-300x225.jpg"
-    },
-    {
-      "id": 30652,
-      "title": "【イベント参加のお知らせ】第5回宇美町スポーツフェスタ",
-      "date": "2026-11-02T13:16:46",
-      "url": "https://anclas.jp/news/2026/11/02/529/",
-      "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/10/image-36-212x300.png"
     }
   ]
 }

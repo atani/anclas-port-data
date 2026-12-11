@@ -1,11 +1,25 @@
 {
-  "generatedAt": "2026-12-10T14:33:34.513Z",
+  "generatedAt": "2026-12-11T10:20:29.338Z",
   "source": {
-    "feedEtag": "\"7f0c7820e445cabc6bdf8e58bdf1307e\"",
-    "feedLastModified": "Thu, 10 Dec 2026 10:13:36 GMT",
+    "feedEtag": "\"0db71881124155a60b178394a69e4a59\"",
+    "feedLastModified": "Fri, 11 Dec 2026 09:06:36 GMT",
     "route": "rest"
   },
   "items": [
+    {
+      "id": 31133,
+      "title": "【加入選手のお知らせ】髙木天菜",
+      "date": "2026-12-11T18:06:35",
+      "url": "https://anclas.jp/news/2026/12/11/12310/",
+      "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/12/い-4-240x300.png"
+    },
+    {
+      "id": 31171,
+      "title": "【加入選手のお知らせ】舘 奈凪海",
+      "date": "2026-12-11T17:59:00",
+      "url": "https://anclas.jp/news/2026/12/11/1477/",
+      "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/12/い-7-240x300.png"
+    },
     {
       "id": 31209,
       "title": "【イベント情報】ボートレース福岡 「福岡J・アンクラス杯」表彰式に参加しました",
@@ -131,20 +145,6 @@
       "date": "2026-11-13T19:14:14",
       "url": "https://anclas.jp/news/2026/11/13/111326/",
       "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/11/応援部ページデザイン案-4-300x169.jpg"
-    },
-    {
-      "id": 30727,
-      "title": "【ベースフード株式会社 様 】新規パートナー契約締結のお知らせ",
-      "date": "2026-11-13T16:00:00",
-      "url": "https://anclas.jp/news/2026/11/13/1311/",
-      "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/11/image-8-300x300.png"
-    },
-    {
-      "id": 30697,
-      "title": "【SPEED STAR福岡大会】 参加レポート 2026.11.08",
-      "date": "2026-11-09T13:46:31",
-      "url": "https://anclas.jp/news/2026/11/09/26118/",
-      "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/11/S__72826908_0-e1794199471971-300x225.jpg"
     }
   ]
 }

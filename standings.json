@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T08:40:42.324Z",
+  "generatedAt": "2026-12-13T13:33:43.413Z",
   "season": "2026",
   "competition": "Qリーグ",
   "table": [
@@ -32,14 +32,14 @@
     {
       "rank": 3,
       "team": "ヴィアマテラス宮崎Alegrita",
-      "played": 13,
-      "win": 7,
+      "played": 14,
+      "win": 8,
       "draw": 1,
       "loss": 5,
-      "gf": 33,
-      "ga": 16,
-      "points": 22,
-      "gd": 17,
+      "gf": 36,
+      "ga": 17,
+      "points": 25,
+      "gd": 19,
       "isAnclas": false
     },
     {
@@ -84,14 +84,14 @@
     {
       "rank": 7,
       "team": "東海大学付属福岡高等学校",
-      "played": 13,
+      "played": 14,
       "win": 3,
       "draw": 1,
-      "loss": 9,
-      "gf": 9,
-      "ga": 24,
+      "loss": 10,
+      "gf": 10,
+      "ga": 27,
       "points": 10,
-      "gd": -15,
+      "gd": -17,
       "isAnclas": false
     },
     {
@@ -125,7 +125,7 @@
     },
     {
       "rank": 3,
-      "leagueRank": 13,
+      "leagueRank": 14,
       "name": "澁澤 光",
       "number": 3,
       "goals": 3

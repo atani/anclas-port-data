@@ -1,11 +1,18 @@
 {
-  "generatedAt": "2026-12-11T10:20:29.338Z",
+  "generatedAt": "2026-12-29T03:01:33.853Z",
   "source": {
-    "feedEtag": "\"0db71881124155a60b178394a69e4a59\"",
-    "feedLastModified": "Fri, 11 Dec 2026 09:06:36 GMT",
+    "feedEtag": "\"cb0dd26574738d789c45480129e679c4\"",
+    "feedLastModified": "Tue, 29 Dec 2026 02:59:56 GMT",
     "route": "rest"
   },
   "items": [
+    {
+      "id": 31294,
+      "title": "「12月18日付けの新聞報道について」",
+      "date": "2026-12-29T11:59:56",
+      "url": "https://anclas.jp/news/2026/12/29/1829/",
+      "thumbnailUrl": "https://anclas.jp/wp-content/themes/anclas/assets/images/logo.png"
+    },
     {
       "id": 31133,
       "title": "【加入選手のお知らせ】髙木天菜",
@@ -138,13 +145,6 @@
       "date": "2026-11-16T13:56:04",
       "url": "https://anclas.jp/news/2026/11/16/11140/",
       "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/11/S__73121818_0-300x225.jpg"
-    },
-    {
-      "id": 30738,
-      "title": "「アンクラス応援部」開設のお知らせ",
-      "date": "2026-11-13T19:14:14",
-      "url": "https://anclas.jp/news/2026/11/13/111326/",
-      "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/11/応援部ページデザイン案-4-300x169.jpg"
     }
   ]
 }

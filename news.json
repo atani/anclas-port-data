@@ -1,11 +1,18 @@
 {
-  "generatedAt": "2026-12-29T07:18:13.701Z",
+  "generatedAt": "2026-12-30T06:42:14.319Z",
   "source": {
-    "feedEtag": "\"f7b670f4f49b8ae4095425c343f5a577\"",
-    "feedLastModified": "Tue, 29 Dec 2026 03:10:49 GMT",
+    "feedEtag": "\"ea74daa9aaf96ed6c3e73776ed813988\"",
+    "feedLastModified": "Wed, 30 Dec 2026 05:22:32 GMT",
     "route": "rest"
   },
   "items": [
+    {
+      "id": 31299,
+      "title": "「役員の選任及び新役員人事について」",
+      "date": "2026-12-30T14:03:14",
+      "url": "https://anclas.jp/news/2026/12/30/12301/",
+      "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/12/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-Web%E3%82%B5%E3%82%A4%E3%83%88-1024x576.png"
+    },
     {
       "id": 31294,
       "title": "「12月18日付けの新聞報道について」",
@@ -138,13 +145,6 @@
       "date": "2026-11-18T13:24:07",
       "url": "https://anclas.jp/news/2026/11/18/1218/",
       "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/11/S__13312027-300x169.jpg"
-    },
-    {
-      "id": 30766,
-      "title": "マッチレポート【KYFA 第30回九州U-18女子サッカー選手権大会 vs.熊本ハートユナイテッドSCフローラ】",
-      "date": "2026-11-16T13:56:04",
-      "url": "https://anclas.jp/news/2026/11/16/11140/",
-      "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/11/S__73121818_0-300x225.jpg"
     }
   ]
 }

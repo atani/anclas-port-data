@@ -1,11 +1,18 @@
 {
-  "generatedAt": "2026-12-30T06:42:14.319Z",
+  "generatedAt": "2026-12-31T11:08:02.337Z",
   "source": {
-    "feedEtag": "\"ea74daa9aaf96ed6c3e73776ed813988\"",
-    "feedLastModified": "Wed, 30 Dec 2026 05:22:32 GMT",
+    "feedEtag": "\"3382d2238db82318b2d8887dcb18948b\"",
+    "feedLastModified": "Thu, 31 Dec 2026 07:59:00 GMT",
     "route": "rest"
   },
   "items": [
+    {
+      "id": 31316,
+      "title": "【監督退任のお知らせ】黒澤怜",
+      "date": "2026-12-31T16:59:00",
+      "url": "https://anclas.jp/news/2026/12/31/12311/",
+      "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/12/image-16-240x300.png"
+    },
     {
       "id": 31299,
       "title": "「役員の選任及び新役員人事について」",
@@ -138,13 +145,6 @@
       "date": "2026-11-19T16:00:00",
       "url": "https://anclas.jp/news/2026/11/19/20261219/",
       "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/11/image-11-212x300.png"
-    },
-    {
-      "id": 30841,
-      "title": "【トップチーム】練習参加　随時受付のお知らせ",
-      "date": "2026-11-18T13:24:07",
-      "url": "https://anclas.jp/news/2026/11/18/1218/",
-      "thumbnailUrl": "https://anclas.jp/wp-content/uploads/2026/11/S__13312027-300x169.jpg"
     }
   ]
 }
